@@ -1,0 +1,122 @@
+[
+  {
+    "question": "What impact does artificial intelligence have on software development?",
+    "answer": "Artificial intelligence is transforming the way we build software.",
+    "faithfulness": 1.0,
+    "relevance": 0.8
+  },
+  {
+    "question": "What type of database is designed to store embeddings for semantic similarity search?",
+    "answer": "Vector databases.",
+    "faithfulness": 0.7,
+    "relevance": 0.9
+  },
+  {
+    "question": "What impact does artificial intelligence have on building software?",
+    "answer": "According to the context, Artificial Intelligence is \"transforming the way we build software.\"",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  },
+  {
+    "question": "What is the impact of artificial intelligence on software development?",
+    "answer": "The answer is: Artificial intelligence is transforming the way we build software.",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  },
+  {
+    "question": "What is AI's impact on building software?",
+    "answer": "According to the context, Artificial intelligence (AI) is \"transforming the way we build software\".",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  },
+  {
+    "question": "What type of databases are used for semantic similarity search?",
+    "answer": "Vector databases.",
+    "faithfulness": 0.7,
+    "relevance": 0.8
+  },
+  {
+    "question": "What impact does artificial intelligence have on software development?",
+    "answer": "According to the context, Artificial intelligence \"is transforming the way we build software.\"",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  },
+  {
+    "question": "What are some examples of how artificial intelligence is changing the software development process?",
+    "answer": "According to the provided context, here are some examples of how artificial intelligence is changing the software development process:\n\n* Large language models can understand and generate human language.\n* Retrieval augmented generation combines search with language generation.\n* Vector databases store embeddings for semantic similarity search.\n\nNote that there may be other ways AI is transforming the software development process not mentioned in this context.",
+    "faithfulness": 1.0,
+    "relevance": 0.6
+  },
+  {
+    "question": "What impact does AI have on building software?",
+    "answer": "According to the context, Artificial intelligence (AI) \"is transforming the way we build software\".",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  },
+  {
+    "question": "What is AI doing to transform software development?",
+    "answer": "According to the context, Artificial intelligence (AI) is \"transforming the way we build software\".",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  },
+  {
+    "question": "What impact does artificial intelligence have on building software?",
+    "answer": "According to the context, artificial intelligence is \"transforming\" the way we build software. Therefore, the answer is:\n\nArtificial intelligence transforms the way we build software.",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  },
+  {
+    "question": "What is one area where artificial intelligence is having a significant impact?",
+    "answer": "According to the context, one area where artificial intelligence is having a significant impact is in \"the way we build software.\"",
+    "faithfulness": 0.9,
+    "relevance": 0.8
+  },
+  {
+    "question": "What impact is artificial intelligence having on the software development process?",
+    "answer": "Artificial intelligence is transforming the way we build software.",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  },
+  {
+    "question": "What is the impact of artificial intelligence on software development?",
+    "answer": "According to the context, the impact of artificial intelligence on software development is that it \"is transforming the way we build software.\"",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  },
+  {
+    "question": "What impact is artificial intelligence having on software development?",
+    "answer": "According to the context, artificial intelligence is \"transforming the way we build software\".",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  },
+  {
+    "question": "What type of databases are used for semantic similarity search?",
+    "answer": "Vector databases.",
+    "faithfulness": 0.8,
+    "relevance": 0.9
+  },
+  {
+    "question": "What is the impact of AI on software development?",
+    "answer": "Artificial intelligence is transforming the way we build software.",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  },
+  {
+    "question": "What impact does AI have on software development?",
+    "answer": "According to the context, Artificial intelligence is transforming the way we build software.",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  },
+  {
+    "question": "What is transforming the way we build software?",
+    "answer": "Artificial intelligence.",
+    "faithfulness": 0.2,
+    "relevance": 0.7
+  },
+  {
+    "question": "What is AI doing to transform software development?",
+    "answer": "According to the context, Artificial intelligence (AI) is \"transforming the way we build software\".",
+    "faithfulness": 1.0,
+    "relevance": 0.9
+  }
+]

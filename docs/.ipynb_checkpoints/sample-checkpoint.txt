@@ -1,0 +1,5 @@
+Artificial intelligence is transforming the way we build software.
+Large language models can understand and generate human language.
+Retrieval augmented generation combines search with language generation.
+Vector databases store embeddings for semantic similarity search.
+The BM25 algorithm is a classic keyword-based ranking function.

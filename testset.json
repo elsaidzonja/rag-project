@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What impact does artificial intelligence have on software development?",
+    "answer": "Artificial intelligence is transforming the way we build software...",
+    "context": "The given text suggests that AI is revolutionizing software construction"
+  },
+  {
+    "question": "What type of database is designed to store embeddings for semantic similarity search?",
+    "answer": "Vector databases",
+    "context": "The given text suggests that vector databases are used for storing embeddings and facilitating semantic similarity searches."
+  },
+  {
+    "question": "What impact does artificial intelligence have on building software?",
+    "answer": "Artificial intelligence is transforming the way we build software",
+    "context": "Given this text"
+  },
+  {
+    "question": "What is the impact of artificial intelligence on software development?",
+    "answer": "Artificial intelligence is transforming the way we build software...",
+    "context": "Original text: Artificial intelligence is transforming the way we build software..."
+  },
+  {
+    "question": "What is AI's impact on building software?",
+    "answer": "AI is transforming the way we build software",
+    "context": "The original text mentions that AI is changing how software is developed."
+  },
+  {
+    "question": "What type of databases are used for semantic similarity search?",
+    "answer": "Vector databases",
+    "context": "The text mentions that vector databases are used to store embeddings for semantic similarity search."
+  },
+  {
+    "question": "What impact does artificial intelligence have on software development?",
+    "answer": "Artificial intelligence is transforming the way we build software",
+    "context": "Given this text"
+  },
+  {
+    "question": "What are some examples of how artificial intelligence is changing the software development process?",
+    "answer": "Artificial intelligence is transforming the way we build software, enabling faster and more accurate coding, improved debugging, and enhanced collaboration.",
+    "context": "The text mentions that AI is impacting software development."
+  },
+  {
+    "question": "What impact does AI have on building software?",
+    "answer": "Artificial intelligence is transforming the way we build software...",
+    "context": "This text starts a discussion about the influence of AI in the field of software development."
+  },
+  {
+    "question": "What is AI doing to transform software development?",
+    "answer": "Artificial intelligence is transforming the way we build software...",
+    "context": "The given text"
+  },
+  {
+    "question": "What impact does artificial intelligence have on building software?",
+    "answer": "Artificial intelligence is transforming the way we build software",
+    "context": "The original text starts with the statement 'Artificial intelligence is transforming the way we build software'"
+  },
+  {
+    "question": "What is one area where artificial intelligence is having a significant impact?",
+    "answer": "Artificial intelligence is transforming the way we build software",
+    "context": "The given text"
+  },
+  {
+    "question": "What impact is artificial intelligence having on the software development process?",
+    "answer": "It's transforming the way we build software...",
+    "context": "The original text starts with this statement."
+  },
+  {
+    "question": "What is the impact of artificial intelligence on software development?",
+    "answer": "Artificial intelligence is transforming the way we build software...",
+    "context": "Text: Artificial intelligence is transforming the way we build software..."
+  },
+  {
+    "question": "What impact is artificial intelligence having on software development?",
+    "answer": "It's transforming the way we build software...",
+    "context": "The original text mentions that AI is transforming software building."
+  },
+  {
+    "question": "What type of databases are used for semantic similarity search?",
+    "answer": "Vector databases",
+    "context": "Given text"
+  },
+  {
+    "question": "What is the impact of AI on software development?",
+    "answer": "Artificial intelligence is transforming the way we build software...",
+    "context": "The provided text is an introduction to a discussion about the effects of artificial intelligence on software engineering."
+  },
+  {
+    "question": "What impact does AI have on software development?",
+    "answer": "Artificial intelligence is transforming the way we build software",
+    "context": "The given text"
+  },
+  {
+    "question": "What is transforming the way we build software?",
+    "answer": "Artificial intelligence",
+    "context": "According to the given text."
+  },
+  {
+    "question": "What is AI doing to transform software development?",
+    "answer": "Artificial intelligence is transforming the way we build software...",
+    "context": "The original text"
+  }
+]

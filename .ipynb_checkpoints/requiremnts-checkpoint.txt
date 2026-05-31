@@ -1,0 +1,9 @@
+qdrant-client
+sentence-transformers
+rank-bm25
+langchain-text-splitters
+fastapi
+uvicorn
+streamlit
+requests
+pydantic
